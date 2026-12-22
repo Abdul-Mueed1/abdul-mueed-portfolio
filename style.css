@@ -977,3 +977,22 @@ img {
         padding: 24px;
     }
 }
+
+/* Olist SQL project button */
+.project-card .btn-outline {
+    display: table;
+    margin: 22px auto 0;
+    padding: 11px 22px;
+    border: 1px solid var(--primary);
+    border-radius: 8px;
+    color: var(--primary);
+    text-align: center;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.project-card .btn-outline:hover {
+    background: var(--primary);
+    color: #172A46;
+    transform: translateY(-2px);
+}
